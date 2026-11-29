@@ -15,10 +15,10 @@
 ## 📁 Struttura della Repository
 
 <!-- TREE_START -->
-```text
-Sistemi-Operativi_Java/
-└── 📁 Lab07/
-```
+<pre><code>Linguaggi-di-programmazione-e-laboratorio/
+├── 📁 Lab07/
+└── 📁 Lab08/
+</code></pre>
 <!-- TREE_END -->
 
 ---
